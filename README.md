@@ -155,7 +155,7 @@ saas-bigdata-platform/
 │   ├── 01_bronze_ingestion.py
 │   ├── 02_silver_transformations.py
 │   ├── 03_gold_metrics.py
-│   ├── 04_sql_analytics.py
+│   ├── 04_sql_analytics.sql
 │   ├── 05_data_quality.py
 │   └── 06_observability.py
 │
@@ -313,7 +313,13 @@ Indicadores exibidos:
 ### Clonar repositório
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/frlucaslopes/saas-bigdata-platform.git
+```
+
+### Entrar na pasta do projeto
+
+```bash
+cd saas-bigdata-platform
 ```
 
 ### Instalar dependências
